@@ -1,0 +1,6 @@
+{
+  "name": "AI Continuous Trust",
+  "description": "Next-Gen Continuous Compliance, Policy-Reality Gap Engine, Threat Modeling & TrustAI System with NovaBank Synthetic Telemetry",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
